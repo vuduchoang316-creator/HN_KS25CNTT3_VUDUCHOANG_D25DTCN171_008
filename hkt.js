@@ -75,9 +75,8 @@ const addNewPokemon = () => {
         if (index2 === -1) {
             console.log("Hệ không hợp lệ. Phải là một trong các giá trị: 'Electric', 'Fire', 'Water', 'Grass', 'Psychic', 'Normal'.");
         }
-        if (!newType || newType === "") {
+        if (!newType || newType.trim()=== "") {
             console.log('Vui lòng nhập hệ cho pokemon');
-
         }
     } while (index2 === -1 || !newType || newType === "");
     let arr = {
